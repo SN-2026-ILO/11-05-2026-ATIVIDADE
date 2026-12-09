@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T20:59:52.386046+00:00",
-  "data_referencia": "2026-12-08",
+  "updated_at": "2026-12-09T23:45:25.978243+00:00",
+  "data_referencia": "2026-12-09",
   "airport_icao": "SBTF",
   "airport_name": "SBTF",
   "airport_info": {
@@ -10,52 +10,6 @@
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
-  "arrivals": [
-    {
-      "callsign": "AZU4464",
-      "numero_voo": "4464",
-      "airline_icao": "AZU",
-      "airline": "Azul",
-      "equipamento_icao": "AT76",
-      "equipamento": "ATR 72",
-      "assentos": "70",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBEG",
-      "destino_icao": "SBTF",
-      "partida_iso": "2026-12-08T16:00:00-03:00",
-      "chegada_iso": "2026-12-08T17:30:00-03:00",
-      "partida_brt": "16:00",
-      "chegada_brt": "17:30",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBEG",
-      "rota_nome": "Manaus"
-    }
-  ],
-  "departures": [
-    {
-      "callsign": "AZU4465",
-      "numero_voo": "4465",
-      "airline_icao": "AZU",
-      "airline": "Azul",
-      "equipamento_icao": "AT76",
-      "equipamento": "ATR 72",
-      "assentos": "70",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBTF",
-      "destino_icao": "SBEG",
-      "partida_iso": "2026-12-08T18:00:00-03:00",
-      "chegada_iso": "2026-12-08T19:30:00-03:00",
-      "partida_brt": "18:00",
-      "chegada_brt": "19:30",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBEG",
-      "rota_nome": "Manaus"
-    }
-  ]
+  "arrivals": [],
+  "departures": []
 }
