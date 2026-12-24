@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T00:59:24.777622+00:00",
-  "data_referencia": "2026-12-23",
+  "updated_at": "2026-12-24T15:59:42.910972+00:00",
+  "data_referencia": "2026-12-24",
   "airport_icao": "SBJR",
   "airport_name": "SBJR",
   "airport_info": {
-    "sg_aerodromo_icao": "SBJR",
-    "sg_aerodromo_iata": "ZZJ",
-    "descricao": "JACAREPAGUÁ - ROBERTO MARINHO - RIO DE JANEIRO - RJ - BRASIL"
+    "sg_aerodromo_icao": "SBIL",
+    "sg_aerodromo_iata": "IOS",
+    "descricao": "BAHIA - JORGE AMADO - ILHÉUS - BA - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
