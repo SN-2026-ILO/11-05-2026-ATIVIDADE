@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T00:57:15.673008+00:00",
-  "data_referencia": "2026-12-24",
+  "updated_at": "2026-12-25T16:03:44.671264+00:00",
+  "data_referencia": "2026-12-25",
   "airport_icao": "SBNM",
   "airport_name": "SBNM",
   "airport_info": {
@@ -10,52 +10,6 @@
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
-  "arrivals": [
-    {
-      "callsign": "GLO2142",
-      "numero_voo": "2142",
-      "airline_icao": "GLO",
-      "airline": "GOL",
-      "equipamento_icao": "B737",
-      "equipamento": "Boeing 737",
-      "assentos": "138",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBSP",
-      "destino_icao": "SBNM",
-      "partida_iso": "2026-12-24T12:15:00-03:00",
-      "chegada_iso": "2026-12-24T14:05:00-03:00",
-      "partida_brt": "12:15",
-      "chegada_brt": "14:05",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBSP",
-      "rota_nome": "Sao Paulo / Congonhas"
-    }
-  ],
-  "departures": [
-    {
-      "callsign": "GLO2143",
-      "numero_voo": "2143",
-      "airline_icao": "GLO",
-      "airline": "GOL",
-      "equipamento_icao": "B737",
-      "equipamento": "Boeing 737",
-      "assentos": "138",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBNM",
-      "destino_icao": "SBSP",
-      "partida_iso": "2026-12-24T14:55:00-03:00",
-      "chegada_iso": "2026-12-24T16:45:00-03:00",
-      "partida_brt": "14:55",
-      "chegada_brt": "16:45",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBSP",
-      "rota_nome": "Sao Paulo / Congonhas"
-    }
-  ]
+  "arrivals": [],
+  "departures": []
 }
